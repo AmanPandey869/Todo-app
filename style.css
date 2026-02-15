@@ -1,0 +1,6 @@
+.container {
+    font-family: Arial, sans-serif;
+    background-color: lab(35.47% -2.43 -29.29);
+    margin: 0;
+    padding: 20px;
+}
